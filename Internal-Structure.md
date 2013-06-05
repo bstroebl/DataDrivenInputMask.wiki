@@ -1,0 +1,1 @@
+Internally every input widget is created from an object of one of DdAttribute's child classes. The DdAttribute object holds all the information necessary for this input widget (e.g. data type, allowed min and max values)
