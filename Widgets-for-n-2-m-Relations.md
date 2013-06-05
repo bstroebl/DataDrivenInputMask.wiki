@@ -2,3 +2,4 @@ In this case we talk about a multi-to-multi relation. Each record of the table i
 ## simple case
 related table contains a primary field and one additional field (normally varchar)
 relation table contains only two fields
+![widget for a simple n-2-m relattion](images/n2m_simple.png)
