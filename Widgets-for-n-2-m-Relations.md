@@ -13,7 +13,7 @@ The related table contains more than two fields, the relation table contains onl
 widget for an advanced n-2-m relation
 
 ## Relation Table with more than two Fields
-A table widget is used for the relation table, the related table's record is identifyied by the first field. The user can _Add_ and _Remove_ entries.
+A table widget is used for the relation table, the related table's record is identifyied by the first field. The user can _Add_ and _Remove_ entries, a double click opens the data-driven input mask for the relation table.
 
 ![widget for multi-field a n-2-m relation](images/n2m_multi.png)
 widget for multi-field a n-2-m relation
