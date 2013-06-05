@@ -4,5 +4,7 @@ In this case we talk about a multi-to-multi relation. Each record of the table i
 related table contains a primary field and one additional field (normally varchar)
 
 relation table contains only two fields
+
 ![widget for a simple n-2-m relation](images/n2m_simple.png)
+
 widget for a simple n-2-m relation
