@@ -9,6 +9,8 @@ Changes in simple n-to-m relations (DdN2mListWidget, DdN2mTreeWidget) are saved 
 
 ### New userclass DdN2mCheckableTableWidget
 
+This new class which can be used in custoim uis is similar to DdN2mListWidget and DdN2mTreeWidget as desired features are ticked to add a relation. Upon ticking the mask for the relation table is opened to add further values. As this is a custom widget a catalog field (from the related table) can be defined which reduces the choice in the DdN2mCheckableTableWidget to those features belonging to the catalog.
+
 ![DdN2mCheckableTableWidget](images/n2m_checkabletable.png)
 new DdN2mCheckableTableWidget
 
