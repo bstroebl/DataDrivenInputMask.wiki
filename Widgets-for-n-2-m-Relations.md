@@ -79,7 +79,27 @@ All fields of the related table are shown in a tree structure, the first field i
 widget for an advanced n-2-m relation
 
 ## Relation Table with more than two Fields
-A table widget is used for the relation table, the related table's record is identifyied by the first field. The user can _Add_ and _Remove_ entries, a double click opens the data-driven input mask for the relation table.
+Now, lets assume the relation table has not only the two primary key fields but additional fields. 
+
+```sql
+-- definition of the relation table
+CREATE TABLE "point_has_multiLookup_with_additional_field"
+(
+  point_gid integer NOT NULL,
+  "multiLookup_id" integer NOT NULL,
+  "dateField" date NOT NULL,
+  CONSTRAINT "point_has_multiLookup_with_additional_field_pkey" PRIMARY KEY (point_gid , "multiLookup_id" ),
+  CONSTRAINT "fk_point_has_multiLookup_waf1" FOREIGN KEY (point_gid)
+      REFERENCES point (gid) MATCH SIMPLE
+      ON UPDATE CASCADE ON DELETE CASCADE,
+  CONSTRAINT "fk_point_has_multiLookup_waf2" FOREIGN KEY ("multiLookup_id")
+      REFERENCES "multiLookup" (id) MATCH SIMPLE
+      ON UPDATE CASCADE ON DELETE NO ACTION
+);
+-- related table is multiLookup
+```
+
+In this case the relation table is displayed in a table widget in which the related table's record is identifyied by the first field. The user can _Add_ and _Remove_ entries, a double click opens the data-driven input mask for the relation table.
 
 ![widget for a multi-field n-2-m relation](images/n2m_multi.png)
 widget for a multi-field n-2-m relation
