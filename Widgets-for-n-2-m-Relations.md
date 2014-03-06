@@ -12,7 +12,7 @@ CREATE TABLE point
   CONSTRAINT enforce_srid_the_geom CHECK (st_srid(the_geom) = my_srid);
 ```
 
-## Simple Case
+### Simple Case
 The related table contains a primary field and one additional field (normally varchar), the relation table contains only two fields. 
 
 ```sql
@@ -44,7 +44,7 @@ This relation is presented as a Ddn2mListWidget. The records of the related tabl
 ![widget for a simple n-2-m relation](images/n2m_simple.png)
 widget for a simple n-2-m relation
 
-## Advanced Case
+### Advanced Case
 The related table contains more than two fields, the relation table contains only two fields. 
 
 ```sql
@@ -78,7 +78,7 @@ All fields of the related table are shown in a tree structure, the first field i
 ![widget for an advanced n-2-m relation](images/n2m_complex.png)
 widget for an advanced n-2-m relation
 
-## Relation Table with more than two Fields
+### Relation Table with more than two Fields
 Now, lets assume the relation table has not only the two primary key fields but additional fields. 
 
 ```sql
@@ -103,3 +103,51 @@ In this case the relation table is displayed in a table widget in which the rela
 
 ![widget for a multi-field n-2-m relation](images/n2m_multi.png)
 widget for a multi-field n-2-m relation
+
+### User class of a table with an optional catalog
+
+This widget must be added in a plugin subclassing DataDrivenUi. Using the catalog table is optional.
+
+```sql
+-- definition of the catalog table
+CREATE TABLE "catalog"`
+(
+  id integer NOT NULL,
+  catalog character varying(45) NOT NULL,
+  CONSTRAINT "catalog_pkey" PRIMARY KEY (id )
+);
+
+-- definition of the related table
+CREATE TABLE "multi_lookup_with_catalog"
+(
+  id integer NOT NULL,
+  catalog_id integer NOT NULL,
+  CONSTRAINT "multi_lookup_with_catalog" PRIMARY KEY (id ),
+  CONSTRAINT "fk_multi_lookup_with_catalog" FOREIGN KEY (point_catalog_id)
+      REFERENCES catalog (id) MATCH SIMPLE
+      ON UPDATE CASCADE ON DELETE RESTRICT,
+);
+-- definition of the relation table
+CREATE TABLE "point_has_multiLookup_with_catalog"
+(
+  point_gid integer NOT NULL,
+  "multiLookup_id" integer NOT NULL,
+  amount integer NOT NULL default 1,
+  description character varying(64),
+  CONSTRAINT "point_has_multiLookup_with_catalog_pkey" PRIMARY KEY (point_gid , "multiLookup_id" ),
+  CONSTRAINT "fk_point_has_multiLookup_wc1" FOREIGN KEY (point_gid)
+      REFERENCES point (gid) MATCH SIMPLE
+      ON UPDATE CASCADE ON DELETE CASCADE,
+  CONSTRAINT "fk_point_has_multiLookup_wc2" FOREIGN KEY ("multiLookup_id")
+      REFERENCES "multi_lookup_with_catalog" (id) MATCH SIMPLE
+      ON UPDATE CASCADE ON DELETE NO ACTION
+);
+```
+
+All possible values of the related table are displayed in a table widget, those included in the relation table are ticked and moved to the top upon opening (similar to the DdN2mTreeWidget). A double click opens the data-driven input mask for the relation table and ticks the record (if not already ticked). To make it easier for the user to find the values catalogs can be defined.
+
+![DdN2mCheckableTableWidget](images/n2m_checkabletable_all.png)
+DdN2mCheckableTableWidget showing all possible entries in the relation table
+
+![DdN2mCheckableTableWidget](images/n2m_checkabletable.png)
+DdN2mCheckableTableWidget showing showing only entries contained in catalog2
