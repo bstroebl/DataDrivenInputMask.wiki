@@ -15,6 +15,8 @@ This new class which can be used in custom uis is similar to DdN2mListWidget and
 
 new DdN2mCheckableTableWidget
 
+See the [[Widgets-for-n-2-m-Relations]] for a detailed discussion of n-to-m classes. 
+
 All user classes are in a new package called userclass. Current user classes are
 * DdN2mCheckableTableWidget
 * DdPushButton
