@@ -124,6 +124,7 @@ CREATE TABLE "catalog"`
 CREATE TABLE "multi_lookup_with_catalog"
 (
   id integer NOT NULL,
+  sevice character varying(64) NOT NULL,
   catalog_id integer NOT NULL,
   CONSTRAINT "multi_lookup_with_catalog" PRIMARY KEY (id ),
   CONSTRAINT "fk_multi_lookup_with_catalog" FOREIGN KEY (point_catalog_id)
