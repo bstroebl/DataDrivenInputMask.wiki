@@ -42,6 +42,7 @@ CREATE TABLE "point_has_multiLookup"
 This relation is presented as a Ddn2mListWidget. The records of the related table are sorted alphabetically, any already chosen records are moved to the top when opening the mask.
 
 ![widget for a simple n-2-m relation](images/n2m_simple.png)
+
 widget for a simple n-2-m relation
 
 ### Advanced Case
@@ -76,7 +77,8 @@ CREATE TABLE "point_has_complexLookup"
 All fields of the related table are shown in a tree structure, the first field identifying the dataset. The records of the related table are sorted alphabetically, any already chosen records are moved to the top when opening the mask.
 
 ![widget for an advanced n-2-m relation](images/n2m_complex.png)
-widget for an advanced n-2-m relation
+
+widget for an advanced n-2-m relation (DdN2mTreeWidget)
 
 ### Relation Table with more than two Fields
 Now, lets assume the relation table has not only the two primary key fields but additional fields. 
@@ -102,6 +104,7 @@ CREATE TABLE "point_has_multiLookup_with_additional_field"
 In this case the relation table is displayed in a table widget in which the related table's record is identifyied by the first field. The user can _Add_ and _Remove_ entries, a double click opens the data-driven input mask for the relation table.
 
 ![widget for a multi-field n-2-m relation](images/n2m_multi.png)
+
 widget for a multi-field n-2-m relation
 
 ### User class of a table with an optional catalog
@@ -147,7 +150,9 @@ CREATE TABLE "point_has_multiLookup_with_catalog"
 All possible values of the related table are displayed in a table widget, those included in the relation table are ticked and moved to the top upon opening (similar to the DdN2mTreeWidget). A double click opens the data-driven input mask for the relation table and ticks the record (if not already ticked). To make it easier for the user to find the values catalogs can be defined.
 
 ![DdN2mCheckableTableWidget](images/n2m_checkabletable_all.png)
+
 DdN2mCheckableTableWidget showing all possible entries in the relation table
 
 ![DdN2mCheckableTableWidget](images/n2m_checkabletable.png)
+
 DdN2mCheckableTableWidget showing showing only entries contained in catalog2
