@@ -23,7 +23,7 @@ All user classes are in a new package called userclass. Current user classes are
 
 ### Further improvements of min and max values for date fields
 
-Now a time span relative to today can be set. To use this new feature pass "today + <amount_days>" or "today - <amount_days>" as min or max value, e.g. "today + 30".
+Now a time span in days relative to today can be set. To use this new feature pass "today + <amount_days>" or "today - <amount_days>" as min or max value, e.g. "today + 30".
 
 ### Configuration throughout the plugin
 
