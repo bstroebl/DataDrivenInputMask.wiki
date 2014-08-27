@@ -1,0 +1,1 @@
+Simple widgets are one-line widgets for input of strings, numbers or dates
