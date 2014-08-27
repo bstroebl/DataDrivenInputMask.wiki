@@ -3,7 +3,7 @@ Simple widgets are one-line widgets for input of e.g. strings, numbers or dates.
 ###String input
 Simply type the string you want in the provided field.
 ###Number input (integer or decimal numbers)
-Simply type the number into the field. Local settings for group and decimal separators are applied, so if you set the decimal separator on your computer to `,` you must not use `.`. Any number saved is displayed in the same way in the first place (group separator and decimal separator).
+Simply type the number into the field. Local settings for group and decimal separators are applied, so if you set the decimal separator on your computer to `,` you must not use `.`. Any number saved is displayed in the same way in the first place (with group separator and decimal separator). The group separator may be placed anywhere, it is simply ignored.
 ###Foreign key input (normally integer)
 Foreign keys are input via combo boxes. Upon typing into the combo box the first matching input value is highlighted.
 ###Date input
