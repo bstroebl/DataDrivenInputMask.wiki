@@ -9,4 +9,4 @@ Foreign keys are input via combo boxes. Upon typing into the combo box the first
 ###Date input
 For date input a calendar widget is provided; the date is displayed according to your local settings.
 ###Boolean input
-Tick or untick the box to save `true` or `false`.
+Check or uncheck the box to save `true` or `false`.
