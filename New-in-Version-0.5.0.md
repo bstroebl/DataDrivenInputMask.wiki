@@ -5,10 +5,10 @@ Version 0.5.0 is a major step. Now it is possible to create custom masks without
 
 Configuration includes: 
 * choosing your own labels instead of the field name
-* create tabs and assign fields to them
-* arrange the order of fields in the tab
-* hide fields (e.g. primary keys that get a default value anyways)
-* set a field's min/max values 
+* creating tabs and assigning fields to them
+* arranging the order of fields in the tab
+* hiding fields (e.g. primary keys that get a default value anyways)
+* setting a field's min/max values 
 
 How to do it: Activate a layer, choose "Configure mask" and add your desired tabs and field specs. If you add only one tab and leave tab_alias empty the default tab will be created. **Caution**: if you add only some of the fields they will be shown on top because their field_order is specified, whereas the field_order of the rest is not.
 
