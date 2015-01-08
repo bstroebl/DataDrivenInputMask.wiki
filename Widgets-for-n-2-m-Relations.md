@@ -109,7 +109,7 @@ widget for a multi-field n-2-m relation
 
 ### User class of a table with an optional catalog
 
-This widget must be added in a plugin subclassing DataDrivenUi. Using the catalog table is optional.
+This widget must be added in a plugin either subclassing DataDrivenUi or using DdManager's `addInputWidget()` or `replaceInputWidget()` methods. Using the catalog table is optional.
 
 ```sql
 -- definition of the catalog table
