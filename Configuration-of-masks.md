@@ -1,7 +1,7 @@
 As configuration of masks through the configuration tables has evolved over serveral releases this page is dedicated to all that you should know about it.
 
 ### How to do it 
-Activate a layer, click _Configure mask_ from the _Vector_ - _DataDrivenInputMask_ menu and add your desired tabs and field specs. 
+Activate a layer, click _Configure mask_ from the _Vector_ - _DataDrivenInputMask_ menu and add your desired tabs and field specs. The settings are applied to the mask after you initialize your layer the next time.
 
 ### Tabs
 Add as many tabs as you need to structure your mask. Do not forget to add fields to the tab. If you add only one tab and leave tab_alias empty the default tab will be created. 
