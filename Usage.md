@@ -16,5 +16,7 @@ Configuration includes:
 
 How to do it: Activate a layer, click _Configure mask_ and add your desired tabs and field specs. If you add only one tab and leave tab_alias empty the default tab will be created. **Caution**: if you add only some of the fields of the table they will be shown on top because their field_order is specified, whereas the field_order of the rest is not.
 
+See [[Configuration of masks]] for details.
+
 ### Layer action
 Each initialized layer gets a layer action _showDdForm_. When this action is active and any feature in the layer is clicked on the input mask for this feature is opened. If the layer can be edited it is immediately put into editing mode thus any changes to the feature are directly saved to the layer (**no undo**).
