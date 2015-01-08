@@ -17,4 +17,4 @@ DdManager has gotten three new api methods: getInputWidget(), addInputWidget(), 
     myNewWidget = ddui.DdLineEditInt(myDdAttribute)
     ddmanager.replaceInputWidget(myLayer, "myIntegerField", myNewWidget)
 
-This disables the widget, which is - of course - easier to achieve by the methods shown above :-)
+This disables the widget, which is - of course - easier to achieve by the methods shown above :-) However this starts getting interesting if - for one reason or another - you want to present only a subset of values to your user in a combo box or a list or tree widget.
