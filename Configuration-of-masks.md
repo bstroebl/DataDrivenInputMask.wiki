@@ -1,0 +1,20 @@
+As configuration of masks through the configuration tables has evolved over serveral releases this page is dedicated to all that you should know about it.
+
+### How to do it 
+Activate a layer, click _Configure mask_ from the _Vector_ - _DataDrivenInputMask_ menu and add your desired tabs and field specs. 
+
+### Tabs
+Add as many tabs as you need to structure your mask. Do not forget to add fields to the mask. If you add only one tab and leave tab_alias empty the default tab will be created. 
+
+### Fields
+Define the behaviour of the fields' input widgets
+
+* **field_alias**: set an alias for the widget instead of using the default (field name)
+* **field_skip**: skip (hide) a field (e.g. primary keys that get a default value anyways)
+* **field_search**: include the field in the search mask
+* **field_order**: arrange the order of fields within the tab (without configuration the fields are ordered according to their creation time)
+* **field_min**/**field_max**: set a field's min/max values. This applies to integer/floating point/date fields only. You do not need to set both.   
+To set a min/max value for date fields, add the date formatted "yyyy-MM-dd"; to use the current date enter "today"; to use a time span in days relative to today enter `today + <amount_days>` or `today - <amount_days>`, e.g. `today + 30`.
+* **field_enabled**: enable or disable a field (e.g. primary keys that get a default value anyways)
+
+**Caution**: if you add only some of the fields of the table they will be shown on top because their field_order is specified, whereas the field_order of the rest is not.
