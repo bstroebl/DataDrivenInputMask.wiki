@@ -14,7 +14,8 @@ Define the behaviour of the fields' input widgets
 * **field_search**: include the field in the search mask
 * **field_order**: arrange the order of fields within the tab (without configuration the fields are ordered according to their creation time)
 * **field_min**/**field_max**: set a field's min/max values. This applies to integer/floating point/date fields only. You do not need to set both.   
-To set a min/max value for date fields, add the date formatted "yyyy-MM-dd"; to use the current date enter "today"; to use a time span in days relative to today enter `today + <amount_days>` or `today - <amount_days>`, e.g. `today + 30`.
+To set a min/max value for date fields, add the date formatted "yyyy-MM-dd", e.g. `2015-01-31`; to use the current date enter `today`; to use a time span in days relative to today enter  
+`today + <amount_days>` or `today - <amount_days>`, e.g. `today + 30`.
 * **field_enabled**: enable or disable a field (e.g. primary keys that get a default value anyways)
 
 **Caution**: if you add only some of the fields of the table they will be shown on top because their field_order is specified, whereas the field_order of the rest is not.
