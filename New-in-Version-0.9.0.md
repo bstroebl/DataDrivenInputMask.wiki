@@ -16,3 +16,5 @@ DdManager has gotten thre enew api methods: getInputWidget(), addInputWidget(), 
     myDdAttribute.enableWidget = False
     myNewWidget = ddui.DdLineEditInt(myDdAttribute)
     ddmanager.replaceInputWidget(myLayer, "myIntegerField", myNewWidget)
+
+This disables the widget, which is - of course - easier to achieve by the methods shown above.
