@@ -9,10 +9,10 @@ _DataDrivenInputMask_ adds a menu into QGIS' _Vector_ menu with four submenus:
 Configuration includes: 
 * choosing your own labels instead of the field name
 * creating tabs and assigning fields to them
-* arranging the order of fields in the tab (without configuration the fields are ordered according to their creation)
-* hiding fields (e.g. primary keys that get a default value anyways)
+* arranging the order of fields in the tab (without configuration the fields are ordered according to their creation time)
+* skipping (hiding) fields (e.g. primary keys that get a default value anyways)
 * setting a field's min/max values 
-* (new in version 0.9.0) disable fields
+* (new in version 0.9.0) disable fields (e.g. primary keys that get a default value anyways)
 
 How to do it: Activate a layer, click _Configure mask_ and add your desired tabs and field specs. If you add only one tab and leave tab_alias empty the default tab will be created. **Caution**: if you add only some of the fields of the table they will be shown on top because their field_order is specified, whereas the field_order of the rest is not.
 
