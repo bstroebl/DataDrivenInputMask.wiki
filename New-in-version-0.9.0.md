@@ -5,4 +5,4 @@ To disable a field there are two methods:
 1. api-method in DdManager   
 `self.ddmanager.enableInputWidget(myLayer, "myFieldName", doEnable)`
 
-2. (easier) configure it in the config table, see See [[Usage]]
+2. (easier) configure it in the config table, see [[Usage]]
