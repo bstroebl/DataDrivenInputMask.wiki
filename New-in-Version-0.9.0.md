@@ -6,3 +6,13 @@ To disable a field there are two methods:
 `self.ddmanager.enableInputWidget(myLayer, "myFieldName", doEnable)`
 
 2. (easier) configure it in the config table, see [[Usage]]
+
+### Manipulate the mask from you own plugin
+DdManager has gotten thre enew api methods: getInputWidget(), addInputWidget(), removeInputWidget() and replaceInputWidget(), the latter being the most interesting. It allows running initLayer() and then with getInputWidget() access a widget and its DdAttribute, manipulate the attribute, creat a new widget from it and then replace the original with the newly created:
+
+    ddmanager.initLayer(myLayer)  
+    myWidget = ddmananger.getInputWidget(myLayer, "myIntegerField")
+    myDdAttribute = myWidget.attribute
+    myDdAttribute.enableWidget = False
+    myNewWidget = ddui.DdLineEditInt(myDdAttribute)
+    ddmanager.replaceInputWidget(myLayer, "myIntegerField", myNewWidget)
