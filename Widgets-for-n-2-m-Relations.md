@@ -156,4 +156,4 @@ DdN2mCheckableTableWidget showing all possible entries in the relation table
 
 ![DdN2mCheckableTableWidget](images/n2m_checkabletable.png)
 
-DdN2mCheckableTableWidget showing showing only entries contained in catalog2
+DdN2mCheckableTableWidget showing only entries contained in catalog2
