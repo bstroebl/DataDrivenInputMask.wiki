@@ -4,6 +4,8 @@ From this mask the user can edit any data contained in related tables, too (n-2m
 The appearance of the mask (field names, field order, tabs, min and max values) is configurable in dedicated database tables.
 In addition to the input mask a search mask is provided with exactly the same layout as the input mask.
 
+[[Prerequisites]]
+
 [[Usage]]
 
 2014-01-16: [[New in Version 0.5.0]]
