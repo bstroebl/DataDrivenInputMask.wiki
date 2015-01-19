@@ -13,6 +13,7 @@ DdManager has gotten four new api methods:
 * `addInputWidget()`, 
 * `removeInputWidget()` and 
 * `replaceInputWidget()`, 
+
 the latter being the most interesting. It allows running initLayer() and then with getInputWidget() access a widget and its DdAttribute, manipulate the attribute, creat a new widget from it and then replace the original with the newly created (pseudo code):
 
     ddmanager.initLayer(myLayer)  
