@@ -11,5 +11,6 @@ widget for an integer array
 * You can [[configure|Configuration of masks]] input widgets for arrays in exactly the same way as you do for other fields.
 * You can search for features where at least one of its array elements follows a certain criterion (`ANY`).
 * You can search for features where all array elements follow a certain criterion (`ALL`).
+* When searching you can combine several criterions with either `AND` or `OR`.
 
 Refer to the [PostgreSQL's documentation](http://www.postgresql.org/docs/current/static/arrays.html) on how to define arrays and how to search in them.
