@@ -3,9 +3,9 @@ The plugin supports PostgreSQL arrays of the same data types as it does for [[si
 ![widget for an integer array](images/array.png)
 
 ### Features
-* You can add, delete and edit elements in the array.
+* You can add, delete and edit elements in an array.
 * Arrays can hold `NULL` values in order to have a certain number of elements in the array.
-* Arrays can be empty (NULL) if the field has no NotNULL-constraint.
+* Arrays can be totally empty (`NULL`) if there is no NotNULL-constraint defined on the field.
 * You can search for features where at least one of its array elements follow a certain criterion (`ANY`).
 * You can search for features where all array elements follow a certain criterion (`ALL`).
 
