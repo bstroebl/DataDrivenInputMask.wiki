@@ -2,6 +2,8 @@ The plugin supports PostgreSQL arrays of the same data types as it does for [[si
 
 ![widget for an integer array](images/array.png)
 
+widget for an integer array
+
 ### Features
 * You can add, delete and edit elements in an array.
 * Arrays can hold `NULL` values in order to have a certain number of elements in the array.
