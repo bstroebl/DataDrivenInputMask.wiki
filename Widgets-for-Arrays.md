@@ -1,0 +1,1 @@
+![widget for an integer array](images/array.png)
