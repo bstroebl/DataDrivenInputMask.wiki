@@ -1,7 +1,6 @@
 The plugin supports PostgreSQL arrays of the same data types as it does for [[simple widgets|Simple Widgets]] except for the `text` data type (does not make too much sense anyways).
 
 ![widget for an integer array](images/array.png)
-
 widget for an integer array
 
 ### Features
