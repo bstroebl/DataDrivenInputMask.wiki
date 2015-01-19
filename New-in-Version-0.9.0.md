@@ -8,7 +8,12 @@ To disable a field there are two methods:
 2. (easier) configure it in the config table, see [[Usage]]
 
 ### Manipulate the mask from you own plugin
-DdManager has gotten three new api methods: getInputWidget(), addInputWidget(), removeInputWidget() and replaceInputWidget(), the latter being the most interesting. It allows running initLayer() and then with getInputWidget() access a widget and its DdAttribute, manipulate the attribute, creat a new widget from it and then replace the original with the newly created (pseudo code):
+DdManager has gotten four new api methods: 
+* `getInputWidget()`, 
+* `addInputWidget()`, 
+* `removeInputWidget()` and 
+* `replaceInputWidget()`, 
+the latter being the most interesting. It allows running initLayer() and then with getInputWidget() access a widget and its DdAttribute, manipulate the attribute, creat a new widget from it and then replace the original with the newly created (pseudo code):
 
     ddmanager.initLayer(myLayer)  
     myWidget = ddmananger.getInputWidget(myLayer, "myIntegerField")
