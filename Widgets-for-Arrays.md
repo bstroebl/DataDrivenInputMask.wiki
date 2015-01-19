@@ -8,7 +8,7 @@ widget for an integer array
 * You can add, delete and edit elements in an array.
 * Arrays can hold `NULL` values in order to have a certain number of elements in the array.
 * Arrays can be totally empty (`NULL`) if there is no NotNULL-constraint defined on the field.
-* You can [[configure|Configuration of masks]] input widgets for arrays in exactly the same way as you do for normal fields, including min/max values.
+* You can [[configure|Configuration of masks]] input widgets for arrays in exactly the same way as you do for normal fields.
 * You can search for features where at least one of its array elements follow a certain criterion (`ANY`).
 * You can search for features where all array elements follow a certain criterion (`ALL`).
 
