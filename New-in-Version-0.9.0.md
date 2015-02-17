@@ -7,7 +7,7 @@ To disable a field there are two methods:
 
 2. (easier) configure it in the config table, see [[Usage]]
 
-### Manipulate the mask from you own plugin
+### Manipulate the mask from your own plugin
 DdManager has gotten four new api methods: 
 * `getInputWidget()`, 
 * `addInputWidget()`, 
