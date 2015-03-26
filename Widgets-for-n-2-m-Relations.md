@@ -5,11 +5,8 @@ This is the definition of a simple geometry table, loadable as layer into QGIS:
 CREATE TABLE point
 (
   gid integer NOT NULL,
-  the_geom geometry,
-  CONSTRAINT point_pkey PRIMARY KEY (gid ),
-  CONSTRAINT enforce_dims_the_geom CHECK (st_ndims(the_geom) = 2),
-  CONSTRAINT enforce_geotype_the_geom CHECK (geometrytype(the_geom) = 'POINT'::text OR the_geom IS NULL),
-  CONSTRAINT enforce_srid_the_geom CHECK (st_srid(the_geom) = my_srid);
+  the_geom geometry(Point,my_srid),
+  CONSTRAINT point_pkey PRIMARY KEY (gid );
 ```
 
 ### Simple Case
