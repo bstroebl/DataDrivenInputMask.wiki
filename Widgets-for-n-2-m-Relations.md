@@ -6,7 +6,8 @@ CREATE TABLE point
 (
   gid integer NOT NULL,
   the_geom geometry(Point,my_srid),
-  CONSTRAINT point_pkey PRIMARY KEY (gid );
+  CONSTRAINT point_pkey PRIMARY KEY (gid)
+);
 ```
 
 ### Simple Case
