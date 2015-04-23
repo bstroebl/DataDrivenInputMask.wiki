@@ -19,4 +19,4 @@ How to do it: Activate a layer, click _Configure mask_ and add your desired tabs
 See [[Configuration of masks]] for details.
 
 ### Layer action
-Each initialized layer gets a layer action _showDdForm_ (or its local translation if available). When this action is active and any feature in the layer is clicked on the input mask for this feature is opened. If the layer can be edited it is immediately put into editing mode thus any changes to the feature are directly saved to the layer (**no undo**).
+Each initialized layer gets a layer action _showDdForm_ (or its local translation if available). If this action is active and any feature in the layer is clicked on, the input mask for this feature is opened. If the layer can be edited it is immediately put into editing mode thus any changes to the feature are directly saved to the layer (**no undo**).
