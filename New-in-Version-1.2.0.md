@@ -1,6 +1,6 @@
 ### Filter lengthy lists
 
-Widgets for [[Widgets-for-n-2-m-Relations#simple-case simple]] and [[Widgets-for-n-2-m-Relations#advanced-case advanced]] n-2-m relations  can be filtered to only show the choices that match the filter.
+Widgets for [[simple|Widgets-for-n-2-m-Relations#simple-case]] and [[advanced|Widgets-for-n-2-m-Relations#advanced-case]] n-2-m relations  can be filtered to only show the choices that match the filter.
 
 ### Support for QGIS' authentification system
 
