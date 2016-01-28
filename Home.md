@@ -19,3 +19,5 @@ In addition to the input mask a search mask is provided with exactly the same la
 2015-01-08: [[New in Version 0.9.0]]
 
 2015-02-17: [[New in Version 1.0.0]]
+
+2015-09-10: [[New in Version 1.1.0]]
