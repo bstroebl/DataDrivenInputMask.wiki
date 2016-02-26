@@ -4,4 +4,4 @@ Widgets for [[simple|Widgets-for-n-2-m-Relations#simple-case]] and [[advanced|Wi
 
 ### Support for QGIS' authentification system
 
-If a layer is initialized that has been loaded with an authCfgId any additional layer is loaded with auhtCfgId by DataDrivenInputMask, too.
+If a layer is initialized that has been loaded with an authCfgId any additional layer is loaded with auhtCfgId by DataDrivenInputMask, too. This applies to QGIS versions >= 2.12.
