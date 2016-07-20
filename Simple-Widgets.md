@@ -5,7 +5,7 @@ Simply type the string you want in the provided field.
 ###Number input (integer or decimal numbers)
 Simply type the number into the field. Local settings for group and decimal separators are applied, so if you set the decimal separator on your computer to `,` you must not use `.`. Any number saved is displayed in the same way in the first place (with group separator and decimal separator). The group separator may be placed anywhere, it is simply ignored.
 ###Foreign key input (normally integer)
-Foreign keys are input via combo boxes. The combo box shows the values from the first NOT NULL varchar field in the related table. If there is none such field the values from the key field are shown. Upon typing into the combo box the first matching input value is highlighted.
+Foreign keys are input via combo boxes. The combo box shows the values from the first `NOT NULL` varchar field in the related table. If there is none such field the values from the table's key field are shown. Upon typing into the combo box the first matching input value is highlighted.
 ###User class of a foreign key input depending on user input into another combo box
 In cases where the choice of a combo box should be changed by the input made in another combo box you can use the user class `DdRelatedComboBox`. For example reduce the addresses in a combo box when the user chooses a street name in another combo to those addresses being located in this very street. Use DdManager's `addInputWidget()` or `replaceInputWidget()` methods if you want to use this feature.
 ###Date input
