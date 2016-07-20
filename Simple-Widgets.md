@@ -1,4 +1,4 @@
-Simple widgets are one-line widgets for input of e.g. strings, numbers or dates. If the field in the database is defined to be `not null`, a value must be entered; otherwise the value can be set to null upon checking _null_.
+Simple widgets are one-line widgets for input of e.g. strings, numbers or dates.
 
 ###String input
 Simply type the string you want in the provided field.
