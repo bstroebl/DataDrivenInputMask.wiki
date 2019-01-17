@@ -19,6 +19,6 @@ e.g. `today + 30`.
 * **field_enabled**: enable or disable a field (e.g. primary keys that get a default value anyways)
 * **field_multiline**: if the field is a varchar or text field, make it multiline
 * **lookup_field** (since Version 2.2): If the field contains a foreign key to a lookup table, input the name of the field in the lookup table containing the values to be displayed in the combo box.
-* **where_clause** (since Version 2.2): If the field contains a foreign key to a lookup table, input an SQL-WHERE clause (without the WHERE keyword!) to filter the values available in the combo box similar to QGIS' layer filter, e.g. `id IN (10,11,12)`. Be careful when introducing the `where_clause` ex post, already save values not been included in the filter are not displayed any more, instead the top most entry is displayed.
+* **where_clause** (since Version 2.2): If the field contains a foreign key to a lookup table, input an SQL-WHERE clause (without the WHERE keyword!) to filter the values available in the combo box similar to QGIS' layer filter, e.g. `id IN (10,11,12)`. Be careful when introducing the `where_clause` ex post, already saved values not beeing included in the filter are not displayed any more, instead the top most entry is displayed.
 
 **Caution**: if you add only some of the fields of the table they will be shown on top because their field_order is specified, whereas the field_order of the rest is not.
