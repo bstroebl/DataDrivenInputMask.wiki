@@ -29,3 +29,6 @@ If the user does not have INSERT, UPDATE and DELETE rights the layer is not put 
 Clicking the OK button in the DataDrivenInputMask commits any changes to the layer (**no undo!**). If the mask is opened for a layer that already has pending changes, the user is asked to save or discard the changes or abort the opening of the mask (similar to QGIS' default behaviour when toggling the editing status). Thus no previous changes (which might have an undo) are committed. This behaviour can be overridden by passing `askForSave = False` to DdManager's showFeatureForm when writing your own plugin.
 
 Changes in simple n-to-m relations (DdN2mListWidget, DdN2mTreeWidget) are saved upon clicking on OK, whereas changes in DdN2mTableWidgets are saved immediately.
+
+### Search Form
+A form identical with the input mask to search for features in the layer. When opening the search mask the last successful search is reloaded automatically. However after restarting QGIS the search form is reset. Therefore the search dialog offers to save the current search into an XML file and reload it at any time.
