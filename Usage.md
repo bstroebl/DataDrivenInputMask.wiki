@@ -31,6 +31,10 @@ Clicking the OK button in the DataDrivenInputMask commits any changes to the lay
 
 Changes in simple n-to-m relations (DdN2mListWidget, DdN2mTreeWidget) are saved upon clicking on OK, whereas changes in DdN2mTableWidgets are saved immediately.
 
+### Support for QGIS' authentification system
+
+If a layer is initialized that has been loaded with an authCfgId any additional layer is loaded with auhtCfgId by DataDrivenInputMask, too. 
+
 ### Search Form
 A form identical with the input mask to search for features in the layer. When opening the search mask the last successful search is reloaded automatically. However after restarting QGIS the search form is reset. Therefore the search dialog offers to save the current search into an XML file and reload it at any time.
 
