@@ -2,6 +2,7 @@
 _DataDrivenInputMask_ adds a menu into QGIS' _Vector_ menu with four submenus:
 * _Initialize Layer_ creates the masks for the active layer and adds a layer action _showDdForm_
 * _Show Input Form_ opens the input mask for the selected feature(s) in the active layer; the layer is initialized if needed
+* _Multi Input Form_ allows to edit attributes of all selected features in one go. 
 * _Show Search Form_ opens the search mask for the active layer; the layer is initialized if needed
 * _Configure Mask_ lets you edit some dedicated tables stored in _public_ that hold information on the look of the mask (see next section).
 
