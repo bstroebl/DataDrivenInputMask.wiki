@@ -32,3 +32,21 @@ Changes in simple n-to-m relations (DdN2mListWidget, DdN2mTreeWidget) are saved 
 
 ### Search Form
 A form identical with the input mask to search for features in the layer. When opening the search mask the last successful search is reloaded automatically. However after restarting QGIS the search form is reset. Therefore the search dialog offers to save the current search into an XML file and reload it at any time.
+
+### Manipulate the mask from your own plugin
+DdManager has four api methods for this purpose: 
+* `getInputWidget()`, 
+* `addInputWidget()`, 
+* `removeInputWidget()` and 
+* `replaceInputWidget()`, 
+
+the latter being the most interesting. It allows running `initLayer()` and then with `getInputWidget()` access a widget and its DdAttribute, manipulate the attribute, creat a new widget from it and then replace the original with the newly created (pseudo code):
+
+    ddmanager.initLayer(myLayer)  
+    myWidget = ddmananger.getInputWidget(myLayer, "myIntegerField")
+    myDdAttribute = myWidget.attribute
+    myDdAttribute.enableWidget = False
+    myNewWidget = ddui.DdLineEditInt(myDdAttribute)
+    ddmanager.replaceInputWidget(myLayer, "myIntegerField", myNewWidget)
+
+This disables the widget, which is - of course - easier to achieve by [[Configuration-of-masks]]. However this starts getting interesting if - for one reason or another - you want to present only a subset of values to your user in a combo box or a list or tree widget.
