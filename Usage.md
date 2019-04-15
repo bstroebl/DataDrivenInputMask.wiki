@@ -20,3 +20,12 @@ See [[Configuration of masks]] for details.
 
 ### Layer action
 Each initialized layer gets a layer action _showDdForm_ (or its local translation if available). If this action is active and any feature in the layer is clicked on, the input mask for this feature is opened. If the layer can be edited it is immediately put into editing mode thus any changes to the feature are directly saved to the layer (**no undo**).
+
+### Editing mode and committing of changes
+
+**Any layer** where the user has INSERT, UPDATE and DELETE rights **is immediately put into editing mode** upon opening the mask, the OK button is visible and active. 
+If the user does not have INSERT, UPDATE and DELETE rights the layer is not put into editing mode and the OK button is invisible. This behaviour is identical to the behaviour of QGIS' standard mask (except for putting the layer into editing mode, of course :).
+
+Clicking the OK button in the DataDrivenInputMask commits any changes to the layer (**no undo!**). If the mask is opened for a layer that already has pending changes, the user is asked to save or discard the changes or abort the opening of the mask (similar to QGIS' default behaviour when toggling the editing status). Thus no previous changes (which might have an undo) are committed. This behaviour can be overridden by passing `askForSave = False` to DdManager's showFeatureForm when writing your own plugin.
+
+Changes in simple n-to-m relations (DdN2mListWidget, DdN2mTreeWidget) are saved upon clicking on OK, whereas changes in DdN2mTableWidgets are saved immediately.
