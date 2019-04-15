@@ -8,6 +8,8 @@ In addition to the input mask a search mask is provided with exactly the same la
 
 [[Usage]]
 
+[[Precautions]]
+
 2014-01-16: [[New in Version 0.5.0]]
 
 2014-01-29: [[New in Version 0.6.0]]
@@ -21,3 +23,5 @@ In addition to the input mask a search mask is provided with exactly the same la
 2015-02-17: [[New in Version 1.0.0]]
 
 2015-09-10: [[New in Version 1.1.0]]
+
+for any newer features see the [CHANGELOG](https://github.com/bstroebl/DataDrivenInputMask/blob/master/CHANGELOG.md)
