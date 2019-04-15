@@ -22,3 +22,7 @@ e.g. `today + 30`.
 * **where_clause** (since Version 2.2): If the field contains a foreign key to a lookup table, input an SQL-WHERE clause (without the WHERE keyword!) to filter the values available in the combo box similar to QGIS' layer filter, e.g. `id IN (10,11,12)`. Be careful when introducing the `where_clause` ex post, already saved values not beeing included in the filter are not displayed any more, instead the top most entry is displayed.
 
 **Caution**: if you add only some of the fields of the table they will be shown on top because their field_order is specified, whereas the field_order of the rest is not.
+
+### Configuration throughout the plugin
+
+Any configuration stored in the configuration tables is always used whereever suitable. Thus table headers in DdN2mTableWidgets are identical with the labels shown in the mask for the same layer.
