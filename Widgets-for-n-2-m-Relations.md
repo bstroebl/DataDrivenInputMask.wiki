@@ -105,6 +105,10 @@ In this case the relation table is displayed in a table widget in which the rela
 
 widget for a multi-field n-2-m relation
 
+### Filter lengthy lists
+Widgets for n-2-m relations can be filtered to only display the choices that match the filter. Any already selected choice is always displayed regardless of the filter.
+Enter your filter string in the text line and click the filter button or hit `return`. Unset the filter by clicking the _Remove filter_ button.
+
 ### User class of a table with an optional catalog
 
 This widget must be added in a plugin either subclassing DataDrivenUi or using DdManager's `addInputWidget()` or `replaceInputWidget()` methods. Using the catalog table is optional.
