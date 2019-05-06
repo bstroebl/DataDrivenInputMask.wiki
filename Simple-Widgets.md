@@ -13,7 +13,7 @@ For date input a calendar widget is provided; the date is displayed according to
 ### Boolean input
 Click either _yes_ or _no_ to save `true` or `false`.
 ### Geometry field
-The current feature's geometry's area or length ist shown in the mask. Of course it cannot be edited. You can suppress the display of area/length by [[disabling the field in the mask|Configuration of Masks]].
+The current feature's geometry's area or length ist shown in the mask. Of course it cannot be edited. You can suppress the display of area/length by [[skipping the field in the mask|Configuration of Masks]].
 
 ### NULL values
 `NULL` is the absence of a value, therefore it is totally different from `0` (zero) or an empty string! To save a `NULL` simply tick the _null_ checkbox in the right of the line. While the checkbox is ticked the input widget (e.g. text line) is inactive and no value at all can be entered. To reenable the input widget either double-click on it or untick the _null_ checkbox. If the _null_ checkbox is absent the field is defined as `NOT NULL`, i.e. some value has to be entered.
