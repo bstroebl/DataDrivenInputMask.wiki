@@ -11,7 +11,7 @@ CREATE TABLE point
 ```
 
 ### Simple Case
-The related table contains a primary field and one additional field (normally varchar), the relation table contains only two fields. 
+The related table contains a primary key field and one additional field (normally varchar), the relation table contains only two fields. 
 
 ```sql
 -- definition of related table
